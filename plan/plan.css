@@ -34,6 +34,7 @@ pre { background: #0d0d0d; border: 1px solid var(--line); border-radius: 10px; p
 .note { color: var(--muted); font-size: 15px; border-left: 3px solid var(--yellow); padding-left: 12px; margin: 6px 0 16px; max-width: 760px; }
 .mark { background: #000; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; aspect-ratio: 16 / 10; display: flex; align-items: center; justify-content: center; margin-bottom: 12px; }
 .mark img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.mark img.pad { box-sizing: border-box; padding: 7%; }
 .mark.light { background: #fff; }
 .mark.empty { color: var(--muted); font-family: "League Spartan", sans-serif; font-size: 14px; letter-spacing: .1em; text-transform: uppercase; }
 .card h3 { margin-top: 0; }
